@@ -1,0 +1,16 @@
+{
+  "name": "beat-management-system-profile-service",
+  "version": "1.0.0",
+  "description": "Beat Management System — hosted Digital Business Card profile service (by Beat Digital Consult). Every card gets a permanent public link; scanning any card's QR opens this service's full profile page.",
+  "main": "server.js",
+  "engines": { "node": ">=18.0.0" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "UNLICENSED",
+  "author": "Beat Digital Consult"
+}
